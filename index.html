@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mini Social Media App</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div id="dashboard-container">
+
+    <aside id="sidebar">
+      <div class="logo">
+        <h2>Mini Social</h2>
+      </div>
+      <ul>
+        <li class="active" id="home-btn">Home</li>
+        <li id="show-login">Login</li>
+        <li id="show-signup">Signup</li>
+        <li id="logout-btn-sidebar">Logout</li>
+      </ul>
+    </aside>
+
+    <main id="main-content">
+      <header id="dashboard-header">
+        <div class="welcome">Welcome, <span id="user-name">Guest</span></div>
+        <input type="text" id="dashboard-search" placeholder="Search posts...">
+      </header>
+
+      <section id="create-post">
+        <input type="text" id="post-title" placeholder="Post Title">
+        <textarea id="post-text" placeholder="Post Description"></textarea>
+        <input type="text" id="post-image" placeholder="Image URL">
+        <button id="post-btn">Post</button>
+      </section>
+
+      <section id="posts-feed"></section>
+    </main>
+
+  </div>
+<div id="auth-container">
+
+  <!-- SIGNUP FORM -->
+  <form id="signup-form">
+    <span id="close-signup" class="close-btn">&times;</span>
+    <h3>Signup</h3>
+
+    <input type="text" id="signup-name" placeholder="Name" required>
+    <input type="email" id="signup-email" placeholder="Email" required>
+    <input type="password" id="signup-password" placeholder="Password" required>
+
+    <button type="submit">Signup</button>
+  </form>
+
+  <!-- LOGIN FORM -->
+  <form id="login-form" style="display:none;">
+    <span id="close-login" class="close-btn">&times;</span>
+    <h3>Login</h3>
+
+    <input type="email" id="login-email" placeholder="Email" required>
+    <input type="password" id="login-password" placeholder="Password" required>
+
+    <button type="submit">Login</button>
+  </form>
+
+</div>
+
+
+  <div id="edit-modal" class="modal">
+    <div class="modal-content">
+      <h3>Edit Post</h3>
+      <input type="text" id="edit-title">
+      <textarea id="edit-description"></textarea>
+      <input type="text" id="edit-image">
+      <button id="save-edit">Save</button>
+      <button id="close-edit">Cancel</button>
+    </div>
+  </div>
+
+</body>
+  <script src="app.js"></script>
+</html>
